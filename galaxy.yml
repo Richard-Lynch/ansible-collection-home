@@ -18,6 +18,7 @@ tags:
   - printer
   - home
   - automation
+  - infrastructure
 dependencies:
   richard_lynch.common: ">=1.0.0,<2.0.0"
 repository: https://github.com/Richard-Lynch/ansible-collection-home
@@ -30,6 +31,32 @@ build_ignore:
   - roles/*/defaults/SKIP
   - .github
   - .gitignore
+  # template-core's files (the repo's tooling, not the collection's content)
+  - "*/PURPOSE.md"
+  - .claude
+  - .copier-answers.yml
+  - .devcontainer
+  - .editorconfig
+  - .gitattributes
+  - .githooks
+  - .hadolint.yaml
+  - .pre-commit-config.yaml
+  - AGENTS.md
+  - CLAUDE.md
+  - Makefile
+  - REPO.md
+  - _typos.toml
+  - ansible
+  - compose.yaml
+  - data
+  - docs
+  - logs
+  - make
+  - project.mk
+  - renovate.json5
+  - tools
+  - typos.base.toml
+  - zizmor.yml
   - collections.galaxy
   - devkit.toml
   - dist

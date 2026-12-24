@@ -16,7 +16,7 @@
     quiet: true
   when: _canon_printer_job != 'power_off'
 
-- name: "{{ 'RUN' if canon_printer_apply | bool else 'PLAN' }} — {{ _canon_printer_job }}"
+- name: "Maintenance job — {{ ('RUN ' if canon_printer_apply | bool else 'PLAN ') ~ _canon_printer_job }}"
   richard_lynch.home.canon_printer_maintenance:
     host: "{{ canon_printer_host }}"
     job: "{{ _canon_printer_job }}"

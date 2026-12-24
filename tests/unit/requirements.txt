@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Installed by `ansible-test units` into its own environment. canon_rui.py talks to the printer
+# through requests, and its tests patch requests itself.
+requests

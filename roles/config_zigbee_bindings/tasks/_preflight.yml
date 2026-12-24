@@ -50,7 +50,7 @@
 
 - name: Assert the binding services this role calls all exist
   # Named individually rather than trusting the domain's presence: zha_toolkit's service list has
-  # changed across releases, and a missing binds_get would otherwise surface as an unparseable
+  # changed across releases, and a missing binds_get would otherwise surface as an unparsable
   # response much later.
   #
   # `reject('in', have)` and NOT `select('in', required)`: the latter counts how many of the

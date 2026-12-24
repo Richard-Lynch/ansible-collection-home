@@ -31,7 +31,7 @@ provisioner:
 verifier:
   name: ansible
 scenario:
-  # No idempotence step: converge deliberately provokes the role's refusals (an unparseable table,
+  # No idempotence step: converge deliberately provokes the role's refusals (an unparsable table,
   # a declaration with no target) and catches them with block/rescue, so a second converge raises
   # the same errors again — idempotence would read that as a broken ROLE when it is the negative
   # tests working.
