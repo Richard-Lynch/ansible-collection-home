@@ -1,5 +1,0 @@
-{
-  "_comment": "devkit check dependencies baseline: violations that existed when DEP-02..05 arrived. key = RULE|path|name, value = occurrences, and a reason for each. New ones FAIL; an entry that no longer occurs FAILS until removed. Regenerate with `devkit check dependencies --update-baseline` after a fix, never to admit a new one.",
-  "entries": {},
-  "reasons": {}
-}

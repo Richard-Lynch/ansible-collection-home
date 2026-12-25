@@ -40,8 +40,7 @@ Requires ansible-core >=2.19.0.
 ```sh
 make check                          # every check CI runs, in the devcontainer
 make ansible-sanity ansible-test    # ansible-test on its own
-# build from a fresh clone: a build in a checkout also packs untracked files
-dir="$(mktemp -d)" && git clone --quiet . "$dir" && make -C "$dir" ansible-build   # into $dir/ansible/dist
+make ansible-build                  # the tarball a release publishes: tracked files only, into ansible/dist
 ```
 
 CI, the disclosure gate and releases are the Ansible stack of

@@ -26,8 +26,8 @@ documentation: https://github.com/code-is-magic/ansible-collection-home/blob/mai
 homepage: https://github.com/code-is-magic/ansible-collection-home
 issues: https://github.com/code-is-magic/ansible-collection-home/issues
 build_ignore:
-  # Local and secret files a checkout often holds, by common name. A name not listed is packed,
-  # so build from a fresh clone (README.md).
+  # Local and secret files a checkout often holds, by common name. A name not listed is packed
+  # by a plain `ansible-galaxy collection build`, so use `make ansible-build` (README.md).
   - .env*
   - "*/.env*"
   - "*.env"
@@ -85,7 +85,6 @@ build_ignore:
   - .gitignore
   # what template-core's lint asks of each top-level directory
   - "*/PURPOSE.md"
-  - deps-baseline.json
   - collections.galaxy
   - devkit.toml
   - dist

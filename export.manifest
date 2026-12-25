@@ -49,7 +49,6 @@ ansible/uv.lock
 compose.yaml
 configured_roles.txt
 data/PURPOSE.md
-deps-baseline.json
 devkit.toml
 docs/PURPOSE.md
 docs/template/ansible.md
