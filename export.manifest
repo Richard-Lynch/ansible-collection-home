@@ -176,11 +176,11 @@ tests/PURPOSE.md
 tests/sanity/ignore-2.19.txt
 tests/sanity/ignore-2.20.txt
 tests/sanity/ignore-2.21.txt
+tests/unit/plugins/module_utils/test_canon_rui.py
+tests/unit/plugins/module_utils/test_ha_websocket.py
+tests/unit/plugins/module_utils/test_homeassistant.py
+tests/unit/plugins/modules/test_ha_backup_config.py
 tests/unit/requirements.txt
-tests/unit/test_canon_rui.py
-tests/unit/test_ha_backup_config.py
-tests/unit/test_ha_websocket.py
-tests/unit/test_homeassistant.py
 tools/PURPOSE.md
 tools/dev.py
 typos.base.toml

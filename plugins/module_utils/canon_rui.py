@@ -33,7 +33,7 @@ THE PROTOCOL, as measured:
             That is UnsupportedError, a normal answer, not a failure.
 
 Pure logic (hashing, parsing, validation, payload building, diffing) is kept in plain functions so
-it is unit-testable without a printer (tests/unit/test_canon_rui.py). Only CanonRuiClient touches
+it is unit-testable without a printer (tests/unit/plugins/module_utils/test_canon_rui.py). Only CanonRuiClient touches
 the network. Requires `requests` on the controller.
 
 XML PARSING uses the stdlib on purpose: on Python >= 3.7.1 expat never fetches external entities
