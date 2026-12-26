@@ -89,5 +89,5 @@ in **both directions** — a guard with only a passing test proves nothing:
 No Home Assistant is touched: the gate runs before the tar backup, the copy and `core_check`, so
 entering at `tasks_from: _drift_gate` reaches all of the code under test and none of the I/O.
 
-The collection's unit tests (`tests/unit/test_homeassistant.py`) cover the Supervisor module's
+The collection's unit tests (`tests/unit/plugins/module_utils/test_homeassistant.py`) cover the Supervisor module's
 endpoint table.

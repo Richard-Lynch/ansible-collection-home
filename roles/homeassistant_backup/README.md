@@ -60,4 +60,4 @@ listener: an empty token is refused before any connection, an unknown recurrence
 module's own argument spec, and an unreachable Home Assistant fails on the connection — never on
 resolving the module. The websocket conversation itself (schedule diff, update, read-back, check
 mode, `run_now`, authentication) is covered by the module's unit tests
-(`tests/unit/test_ha_backup_config.py`), against a fake socket that answers like Home Assistant.
+(`tests/unit/plugins/modules/test_ha_backup_config.py`), against a fake socket that answers like Home Assistant.

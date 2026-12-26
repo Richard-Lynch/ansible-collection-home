@@ -15,7 +15,7 @@ import sys
 
 import pytest
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "plugins", "module_utils"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "..", "..", "plugins", "module_utils"))
 
 from homeassistant import (  # noqa: E402
     HomeAssistantError,
@@ -152,6 +152,8 @@ class TestSupervisorReadMap:
             _os.path.dirname(__file__),
             "..",
             "..",
+            "..",
+            "..",
             "plugins",
             "modules",
             "homeassistant_supervisor.py",
@@ -186,6 +188,8 @@ class TestSupervisorActions:
         return open(
             _os.path.join(
                 _os.path.dirname(__file__),
+                "..",
+                "..",
                 "..",
                 "..",
                 "plugins",

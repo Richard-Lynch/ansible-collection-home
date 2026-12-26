@@ -75,7 +75,7 @@
   changed_when: false
 
 - name: Collect the readable binding tables
-  # The parse filter RAISES on an unparseable table, so it is only called where the status and the
+  # The parse filter RAISES on an unparsable table, so it is only called where the status and the
   # response shape say the table was genuinely read. Unreadable devices are kept as a separate
   # count rather than being silently folded in as "no bindings".
   #

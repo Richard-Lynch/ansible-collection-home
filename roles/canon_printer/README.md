@@ -140,7 +140,7 @@ The password lives in 1Password and is read with `richard_lynch.common.onepasswo
 
 ## Tests
 
-Pure SDK logic: `tests/unit/test_canon_rui.py` (fixtures captured from a
+Pure SDK logic: `tests/unit/plugins/module_utils/test_canon_rui.py` (fixtures captured from a
 device). The molecule scenario is
 **check-only**: a printer cannot exist in CI, so it asserts the role's argspec
 and gates, not a converge.

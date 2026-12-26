@@ -10,7 +10,7 @@
       non-empty canon_printer_settings (inventory). An empty settings dict would "converge" to nothing and report green.
     quiet: true
 
-- name: "{{ 'APPLY' if canon_printer_apply | bool else 'PLAN' }} — converge settings against the live printer"
+- name: "Converge settings against the live printer — {{ 'APPLY' if canon_printer_apply | bool else 'PLAN' }}"
   richard_lynch.home.canon_printer_settings:
     host: "{{ canon_printer_host }}"
     password: "{{ canon_printer_password }}"
