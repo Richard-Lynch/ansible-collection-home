@@ -47,8 +47,7 @@ CI, the disclosure gate and releases are the Ansible stack of
 [template-core](https://github.com/Richard-Lynch/template-core)
 ([docs/template/ansible.md](docs/template/ansible.md)). A release is a merged pull
 request that bumps `version` in `galaxy.yml` and adds the matching
-`CHANGELOG.md` section. `export.manifest` lists every tracked path; update it in
-the same commit as any file added or removed.
+`CHANGELOG.md` section.
 
 ## Licence
 
