@@ -17,7 +17,6 @@
 .githooks/pre-commit
 .githooks/pre-push
 .github/CODEOWNERS
-.github/actionlint.yaml
 .github/repo-settings.json
 .github/rulesets/ci-ansible.json
 .github/rulesets/main.json
@@ -26,10 +25,7 @@
 .github/workflows/ansible-disclose.yml
 .github/workflows/ansible-release.yml
 .github/workflows/ansible.yml
-.github/workflows/ci.yml
 .github/workflows/core.yml
-.github/workflows/disclose.yml
-.github/workflows/release.yml
 .github/workflows/runner-guards.yml
 .github/workflows/template-drift.yml
 .gitignore
@@ -53,7 +49,6 @@ ansible/uv.lock
 compose.yaml
 configured_roles.txt
 data/PURPOSE.md
-deps-baseline.json
 devkit.toml
 docs/PURPOSE.md
 docs/template/ansible.md
@@ -176,9 +171,6 @@ roles/homeassistant_update/meta/main.yml
 roles/homeassistant_update/tasks/_resolve_defaults.yml
 roles/homeassistant_update/tasks/main.yml
 tests/PURPOSE.md
-tests/sanity/ignore-2.19.txt
-tests/sanity/ignore-2.20.txt
-tests/sanity/ignore-2.21.txt
 tests/unit/plugins/module_utils/test_canon_rui.py
 tests/unit/plugins/module_utils/test_ha_websocket.py
 tests/unit/plugins/module_utils/test_homeassistant.py
